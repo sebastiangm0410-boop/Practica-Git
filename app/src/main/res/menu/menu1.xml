@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/opcGuardar"
+        android:title="Guardar"
+        android:icon="@drawable/guardar"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/opcLimpiar"
+        android:title="Limpiar"
+        android:icon="@drawable/delete_lim"
+        app:showAsAction="ifRoom"/>
+    <item
+        android:id="@+id/opcCargar"
+        android:title="Cargar"
+        android:icon="@drawable/iconocargar"
+        app:showAsAction="ifRoom"
+        />
+        <item
+        android:id="@+id/opcDescargar"
+        android:title="Respaldar"
+        android:icon="@drawable/iconodescargar"
+        app:showAsAction="ifRoom"
+        />
+
+</menu>
